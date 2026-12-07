@@ -2,14 +2,6 @@
 
 Spectral Pocket-Aware Cross-modal Encoder Representation for Drug--Target Affinity Prediction
 
-## Setup
-
-Python 3.10+. Install PyTorch for your hardware, then:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Data
 
 Prepare the following files under `data/<dataset>/`:
